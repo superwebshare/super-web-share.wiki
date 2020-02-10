@@ -2,7 +2,7 @@ Welcome to the Super Web Share GitHub wiki!
 
 Looking for one of the following?
 
-[https://github.com/superwebshare/super-web-share/blob/master/README.md](General usage of the Super Web Share WordPress Plugin repository.)
+[General usage of the Super Web Share WordPress Plugin repository.](https://github.com/superwebshare/super-web-share/blob/master/README.md)
 
 <p>
     <a href="https://twitter.com/intent/follow?screen_name=superwebshare">
