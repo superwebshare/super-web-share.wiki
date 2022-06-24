@@ -8,7 +8,7 @@ Looking for one of the following?
     <a href="https://twitter.com/intent/follow?screen_name=superwebshare">
 		<img src="https://img.shields.io/twitter/follow/superwebshare.svg?style=social&logo=twitter" alt="follow SuperWebShare on Twitter">
 	</a>
-	<a href="https://github.com/superwebshare/SuperWebShare-WordPress-Plugin">
+	<a href="https://github.com/superwebshare/super-web-share/">
 		<img src="https://img.shields.io/github/stars/superwebshare/super-web-share.svg?style=social&logo=github&label=SuperWebShare" alt="Star Super Web Share">
 	</a>	
 
